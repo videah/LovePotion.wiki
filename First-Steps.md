@@ -1,10 +1,10 @@
 ### Introduction
 This tutorial will guide you through the first steps.
 
-### What is LovePotion?
+### What is LövePotion?
 todo: text
 
-### What is Love2D?
+### What is LÖVE?
 todo: text
 
 ### What is Lua?
