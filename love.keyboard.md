@@ -3,6 +3,7 @@
 |---------|----------------------------------|
 | Usage   | love.keyboard.isDown(string KEY) |
 | Example | love.keyboard.isDown("start")    |
+| Returns | boolean                          |
 
 ## Keys
 #### General
