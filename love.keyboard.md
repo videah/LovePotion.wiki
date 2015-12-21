@@ -24,6 +24,14 @@
 | left  | DPad-left    |
 | right | DPad-right   |
 
+#### Shoulder Buttons
+| Key    | Explaination  |
+|--------|---------------|
+| KEY_L  | L Button      |
+| KEY_R  | R Button      |
+| KEY_ZL | ZL Button     |
+| KEY_ZR | ZR Button     |
+
 #### Circle-Pad
 | Key            | Explaination    |
 |----------------|-----------------|
