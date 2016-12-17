@@ -38,7 +38,7 @@
 | cpadup    | CirclePad-Up    |
 | cpaddown  | CirclePad-Down  |
 | cpadleft  | CirclePad-left  |
-| cpqdright | CirclePad-right |
+| cpadright | CirclePad-right |
 
 #### C-Stick
 | Key              | Explaination   |
