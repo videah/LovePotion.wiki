@@ -19,10 +19,10 @@
 #### D-Pad
 | Key   | Explaination |
 |-------|--------------|
-| up    | DPad-Up      |
-| down  | DPad-Down    |
-| left  | DPad-left    |
-| right | DPad-right   |
+| up    | up           |
+| down  | down         |
+| left  | left         |
+| right | right        |
 
 #### Shoulder Buttons
 | Key    | Explaination  |
